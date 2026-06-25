@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Plan — España B1</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">🥑 España <span>B1</span> 🌻</a>
+    <div class="header-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="zh">中文</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">首页</a></li>
+        <li><a href="travel.html" data-i18n="nav.travel">旅行实用</a></li>
+        <li><a href="listening.html" data-i18n="nav.listening">听力练习</a></li>
+        <li><a href="dele.html" data-i18n="nav.dele">DELE 备考</a></li>
+        <li><a href="culture.html" data-i18n="nav.culture">西班牙文化</a></li>
+        <li><a href="grammar.html" data-i18n="nav.grammar">语法词汇</a></li>
+        <li><a href="plan.html" data-i18n="nav.plan">学习计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <h1 data-i18n="plan.title">📅 学习计划</h1>
+    <p data-i18n="plan.subtitle">4 个月 DELE B1 备考路线 + 旅行准备</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="countdown-box">
+      <div class="countdown-number" id="countdown-days">—</div>
+      <div class="countdown-label" data-i18n="plan.countdown">距离 DELE B1 考试还有（天）</div>
+      <div style="margin-top:1rem">
+        <label style="font-size:0.9rem;opacity:0.85" data-i18n="plan.setDate">设置考试日期：</label><br>
+        <input type="date" class="countdown-date-input" id="exam-date">
+      </div>
+    </div>
+
+    <h2 class="section-title" data-i18n="plan.roadmap">🗓️ 4 个月学习路线</h2>
+    <p class="section-subtitle" data-i18n="plan.roadmapSub">从现在到考试，分阶段突破</p>
+    <div class="timeline" id="study-timeline"></div>
+  </div>
+</section>
+
+<section class="section" style="background: var(--white);">
+  <div class="container">
+    <h2 class="section-title" data-i18n="plan.daily">📋 每日学习建议</h2>
+    <p class="section-subtitle" data-i18n="plan.dailySub">每天 1–1.5 小时，坚持就是胜利</p>
+    <div class="cards-grid" id="plan-daily"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title" data-i18n="plan.resources">🔗 推荐资源</h2>
+    <p class="section-subtitle" data-i18n="plan.resourcesSub">配合本站使用的优质外部资源</p>
+    <div id="plan-resources"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>🥑 <strong>España B1</strong> 🌻 — <span data-i18n="footer.plan">¡Tú puedes!</span></p>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

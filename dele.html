@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DELE B1 — España B1</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">🥑 España <span>B1</span> 🌻</a>
+    <div class="header-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="zh">中文</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">首页</a></li>
+        <li><a href="travel.html" data-i18n="nav.travel">旅行实用</a></li>
+        <li><a href="listening.html" data-i18n="nav.listening">听力练习</a></li>
+        <li><a href="dele.html" data-i18n="nav.dele">DELE 备考</a></li>
+        <li><a href="culture.html" data-i18n="nav.culture">西班牙文化</a></li>
+        <li><a href="grammar.html" data-i18n="nav.grammar">语法词汇</a></li>
+        <li><a href="plan.html" data-i18n="nav.plan">学习计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <h1 data-i18n="dele.title">📝 DELE B1 备考</h1>
+    <p data-i18n="dele.subtitle">阅读 · 听力 · 写作 · 口语 — 四项考试全攻略</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="info-box">
+      <strong data-i18n="dele.about">关于 DELE B1：</strong><span data-i18n="dele.aboutText">DELE 是西班牙官方西班牙语水平考试。B1 对应 CEFR 中级，总分 100 分，四项各 25 分，每项需达到 30%（7.5 分）且总分 ≥ 60 分才算通过。</span>
+    </div>
+    <div id="dele-sections"></div>
+  </div>
+</section>
+
+<section class="section" style="background: var(--white);">
+  <div class="container">
+    <h2 class="section-title" data-i18n="dele.writing">✍️ 写作邮件模板</h2>
+    <p class="section-subtitle" data-i18n="dele.writingSub">DELE B1 写作第一题常用格式，背下来考场直接用</p>
+    <div class="grammar-card">
+      <pre style="white-space:pre-wrap;font-family:var(--font);font-size:0.9rem;line-height:1.8" id="writing-template"></pre>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title" data-i18n="dele.grammarQuiz">🧠 语法小测验</h2>
+    <p class="section-subtitle" data-i18n="dele.grammarQuizSub">检验 B1 核心语法掌握情况</p>
+    <div id="grammar-quiz" data-quiz="grammar"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>🥑 <strong>España B1</strong> 🌻 — <span data-i18n="footer.dele">¡Mucha suerte en el examen!</span></p>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('writing-template').textContent = DELE_WRITING_TEMPLATE;
+});
+</script>
+</body>
+</html>

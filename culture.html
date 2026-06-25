@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Culture — España B1</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">🥑 España <span>B1</span> 🌻</a>
+    <div class="header-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="zh">中文</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">首页</a></li>
+        <li><a href="travel.html" data-i18n="nav.travel">旅行实用</a></li>
+        <li><a href="listening.html" data-i18n="nav.listening">听力练习</a></li>
+        <li><a href="dele.html" data-i18n="nav.dele">DELE 备考</a></li>
+        <li><a href="culture.html" data-i18n="nav.culture">西班牙文化</a></li>
+        <li><a href="grammar.html" data-i18n="nav.grammar">语法词汇</a></li>
+        <li><a href="plan.html" data-i18n="nav.plan">学习计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <h1 data-i18n="culture.title">🎭 西班牙文化</h1>
+    <p data-i18n="culture.subtitle">了解文化，才能真正融入西班牙生活</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="culture-grid" id="culture-grid"></div>
+  </div>
+</section>
+
+<section class="section" style="background: var(--white);">
+  <div class="container">
+    <h2 class="section-title" data-i18n="culture.media">🎬 影视推荐</h2>
+    <p class="section-subtitle" data-i18n="culture.mediaSub">通过影视作品感受西班牙文化，同时练听力</p>
+    <div class="cards-grid" id="media-picks"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title" data-i18n="culture.quiz">🧠 文化小测验</h2>
+    <p class="section-subtitle" data-i18n="culture.quizSub">测测你对西班牙文化了解多少</p>
+    <div id="culture-quiz" data-quiz="culture"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>🥑 <strong>España B1</strong> 🌻 — <span data-i18n="footer.culture">¡Viva España!</span></p>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grammar — España B1</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">🥑 España <span>B1</span> 🌻</a>
+    <div class="header-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="zh">中文</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">首页</a></li>
+        <li><a href="travel.html" data-i18n="nav.travel">旅行实用</a></li>
+        <li><a href="listening.html" data-i18n="nav.listening">听力练习</a></li>
+        <li><a href="dele.html" data-i18n="nav.dele">DELE 备考</a></li>
+        <li><a href="culture.html" data-i18n="nav.culture">西班牙文化</a></li>
+        <li><a href="grammar.html" data-i18n="nav.grammar">语法词汇</a></li>
+        <li><a href="plan.html" data-i18n="nav.plan">学习计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <h1 data-i18n="grammar.title">📖 语法与词汇</h1>
+    <p data-i18n="grammar.subtitle">B1 核心语法 + 主题词汇闪卡</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title" data-i18n="grammar.flashcards">🃏 词汇闪卡</h2>
+    <p class="section-subtitle" data-i18n="grammar.flashcardsSub">点击卡片翻转，支持发音</p>
+    <div class="flashcard-area">
+      <div class="flashcard-controls">
+        <label data-i18n="grammar.selectTopic">选择主题：</label>
+        <select id="vocab-category">
+          <option value="viaje" data-i18n="grammar.topic.viaje">旅行词汇</option>
+          <option value="comida" data-i18n="grammar.topic.comida">饮食词汇</option>
+          <option value="dele" data-i18n="grammar.topic.dele">DELE 高频词</option>
+        </select>
+      </div>
+      <div id="flashcard-container"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background: var(--white);">
+  <div class="container">
+    <h2 class="section-title" data-i18n="grammar.core">📐 B1 核心语法</h2>
+    <p class="section-subtitle" data-i18n="grammar.coreSub">DELE B1 必考语法点，附例句</p>
+    <div id="grammar-list"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>🥑 <strong>España B1</strong> 🌻 — <span data-i18n="footer.grammar">¡Sigue practicando!</span></p>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

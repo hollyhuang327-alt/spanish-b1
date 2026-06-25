@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel — España B1</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">🥑 España <span>B1</span> 🌻</a>
+    <div class="header-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="zh">中文</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">首页</a></li>
+        <li><a href="travel.html" data-i18n="nav.travel">旅行实用</a></li>
+        <li><a href="listening.html" data-i18n="nav.listening">听力练习</a></li>
+        <li><a href="dele.html" data-i18n="nav.dele">DELE 备考</a></li>
+        <li><a href="culture.html" data-i18n="nav.culture">西班牙文化</a></li>
+        <li><a href="grammar.html" data-i18n="nav.grammar">语法词汇</a></li>
+        <li><a href="plan.html" data-i18n="nav.plan">学习计划</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <h1 data-i18n="travel.title">🗺️ 旅行实用</h1>
+    <p data-i18n="travel.subtitle">3 周西班牙之旅 — 机场、交通、餐厅、购物、紧急用语</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="info-box">
+      <strong data-i18n="travel.tip">💡 使用提示：</strong><span data-i18n="travel.tipText">点击 🔊 按钮可以听发音。出发前建议把每个场景的句子过一遍。</span>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-i18n="travel.tab.all">全部</button>
+      <button class="tab-btn">机场 / Airport</button>
+      <button class="tab-btn">交通 / Transport</button>
+      <button class="tab-btn">住宿 / Hotel</button>
+      <button class="tab-btn">餐厅 / Restaurant</button>
+      <button class="tab-btn">购物 / Shopping</button>
+      <button class="tab-btn">紧急 / Emergency</button>
+      <button class="tab-btn">社交 / Social</button>
+    </div>
+
+    <div class="tab-panel active"><div class="phrase-list" id="phrases-all"></div></div>
+    <div class="tab-panel"><div class="phrase-list" id="phrases-airport"></div></div>
+    <div class="tab-panel"><div class="phrase-list" id="phrases-transport"></div></div>
+    <div class="tab-panel"><div class="phrase-list" id="phrases-hotel"></div></div>
+    <div class="tab-panel"><div class="phrase-list" id="phrases-restaurant"></div></div>
+    <div class="tab-panel"><div class="phrase-list" id="phrases-shopping"></div></div>
+    <div class="tab-panel"><div class="phrase-list" id="phrases-emergency"></div></div>
+    <div class="tab-panel"><div class="phrase-list" id="phrases-social"></div></div>
+  </div>
+</section>
+
+<section class="section" style="background: var(--white);">
+  <div class="container">
+    <h2 class="section-title" data-i18n="travel.cities">🏙️ 城市速览</h2>
+    <p class="section-subtitle" data-i18n="travel.citiesSub">了解你即将到访的城市</p>
+    <div id="cities-list"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title" data-i18n="travel.checklist">✅ 出发前清单</h2>
+    <p class="section-subtitle" data-i18n="travel.checklistSub">打勾表示已完成，进度会自动保存</p>
+    <div id="travel-checklist"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>🥑 <strong>España B1</strong> 🌻 — <span data-i18n="footer.travel">¡Buen viaje!</span></p>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
